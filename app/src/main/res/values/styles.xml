@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:colorControlNormal">@color/color_control_normal</item>
+        <item name="android:colorControlHighlight">@color/color_control_highlight</item>
+        <item name="android:colorPrimary">@color/color_primary</item>
+        <item name="android:colorPrimaryDark">@color/color_primary_dark</item>
+        <item name="android:colorAccent">@color/color_accent</item>
+    </style>
+    <style name="AppTheme.Fullscreen" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:colorControlNormal">@color/color_control_normal</item>
+        <item name="android:colorControlHighlight">@color/color_control_highlight</item>
+        <item name="android:colorPrimary">@color/color_primary</item>
+        <item name="android:colorPrimaryDark">@color/color_primary_dark</item>
+        <item name="android:colorAccent">@color/color_accent</item>
+    </style>
+    <style name="AppTheme.NoActionBar" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorControlNormal">@color/color_control_normal</item>
+        <item name="android:colorControlHighlight">@color/color_control_highlight</item>
+        <item name="android:colorPrimary">@color/color_primary</item>
+        <item name="android:colorPrimaryDark">@color/color_primary_dark</item>
+        <item name="android:colorAccent">@color/color_accent</item>
+    </style>
+    <style name="AppTheme.ActionBarFullscreen" parent="@style/AppTheme">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

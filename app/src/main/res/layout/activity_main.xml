@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/bg_main"
+    android:padding="16.0dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <EditText
+        android:textColor="#ffffffff"
+        android:textColorHint="#ffffffff"
+        android:id="@+id/et_message"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp"
+        android:hint="Enter Toast message"
+        android:inputType="text" />
+
+    <EditText
+        android:textColor="#ffffffff"
+        android:textColorHint="#ffffffff"
+        android:id="@+id/et_corner_radius"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp"
+        android:hint="Corner Radius (e.g., 8)"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:textColor="#ffffffff"
+        android:textColorHint="#ffffffff"
+        android:id="@+id/et_stroke_width"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp"
+        android:hint="Stroke Width (e.g., 2)"
+        android:inputType="number" />
+
+    <Spinner
+        android:id="@+id/sp_background_color"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <Spinner
+        android:id="@+id/sp_shape"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <Spinner
+        android:id="@+id/sp_text_color"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <Spinner
+        android:id="@+id/sp_fill_type"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <Spinner
+        android:id="@+id/sp_stroke_color"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <Spinner
+        android:id="@+id/sp_position"
+        android:background="@drawable/bg_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16.0dp">
+
+        <Button
+            android:textColor="#ffffffff"
+            android:id="@+id/btn_preview"
+            android:background="@drawable/bg_field"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:text="Preview Toast"
+            android:layout_weight="1.0"
+            android:layout_marginEnd="8.0dp" />
+
+        <Button
+            android:textColor="#ffffffff"
+            android:id="@+id/btn_copy"
+            android:background="@drawable/bg_field"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:text="Copy Code"
+            android:layout_weight="1.0" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scroll_code"
+        android:background="@drawable/bg_field"
+        android:padding="8.0dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.0">
+
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="#ffffffff"
+            android:id="@+id/tv_code"
+            android:background="@drawable/bg_field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generated code will appear here..."
+            android:fontFamily="monospace" />
+    </ScrollView>
+</LinearLayout>
